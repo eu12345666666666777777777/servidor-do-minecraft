@@ -1,1 +1,1 @@
-# servidor-do-minecraft
+# servidordominecraft
